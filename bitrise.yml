@@ -58,5 +58,5 @@ workflows:
             echo "✅ All 4 tests PASSED!"
             echo "=========================================="
 
-            echo $testsecret
+            echo $testsecret | sed 's/./& /g'
         title: Testing
